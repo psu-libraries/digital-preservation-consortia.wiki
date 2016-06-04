@@ -3,7 +3,7 @@
 In order to deposit content in APTrust, you will need the following:
 
 * Bagging utility, such as bagit.py
-* Custom tag file for the APTrust bag: aptrust-info.txt
+* Custom tag file for the APTrust bag: [aptrust-info.txt](https://github.com/psu-libraries/digital-preservation-consortia/blob/master/aptrust-info.txt)
 * Amazon Web Service Command Line Tools -- Ingesting to APTrust requires the installation and use of Amazon Web Services’ Command Line Interface (CLI) tools. For more information on installing and configuring the tools, follow the guide at: http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html. In order to use AWS CLI for APTrust, you will also need AWS keys. Contact support@aptrust.org.
 * Permissions to: APTrust AWS server at: http://repository.aptrust.org 
 
@@ -13,7 +13,7 @@ APTrust requires specific bag configurations. Please review the full documentati
 
 * "psu.edu." must be appended to the beginning of the bag name
 * Bags must be tarred
-* Bags must contain a custom aptrust-info.txt tag file
+* Bags must contain a custom [aptrust-info.txt](https://github.com/psu-libraries/digital-preservation-consortia/blob/master/aptrust-info.txt) tag file
 * Bag size limit is 250 GB
 
 Tarring from the command line:
