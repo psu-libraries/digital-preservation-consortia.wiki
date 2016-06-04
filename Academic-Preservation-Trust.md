@@ -37,3 +37,8 @@ Full documentation on deletion can be found at: https://sites.google.com/a/aptru
 ##Restoration
 
 Full documentation on restoration can be found at: https://sites.google.com/a/aptrust.org/member-wiki/basic-operations/restoration. 
+
+##Additional Resources
+
+* Member wiki: https://sites.google.com/a/aptrust.org/member-wiki/home
+* Google Group: https://groups.google.com/forum/#!forum/aptrust-community
