@@ -17,7 +17,7 @@ APTrust requires specific bag configurations. Please review the full documentati
 * Bag size limit is 250 GB
 
 Tarring from the command line:
-    tar cvf [bag name].tar [path_to_bag_directory]/
+      tar cvf [bag name].tar [path_to_bag_directory]/
 
 For invoking the BagIt python script (bagit.py) to create a valid APTrust bag, the following command can be used:
 
@@ -28,7 +28,7 @@ For invoking the BagIt python script (bagit.py) to create a valid APTrust bag, t
 Full documentation on ingest can be found at: https://sites.google.com/a/aptrust.org/member-wiki/basic-operations/ingest. 
 
 Basic command for sending a bag to APTrust through Amazon is: 
-    aws s3 cp [tarred bag name] s3://aptrust.receiving.psu.edu/[tarred bag name]
+      aws s3 cp [tarred bag name] s3://aptrust.receiving.psu.edu/[tarred bag name]
 
 ##Deletion
 
