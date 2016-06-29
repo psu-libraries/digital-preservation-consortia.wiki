@@ -23,6 +23,10 @@ For invoking the BagIt python script (bagit.py) to create a valid APTrust bag, t
 
     bagit.py --source-organization 'Pennsylvania State University Libraries' --organization-address '501 Paterno Library, University Park, PA 16802-1812' --contact-name '[your name]' --internal-sender-description '[Collection Title]' --internal-sender-identifier '[Collection Identifier]' --bag-count '1 of 1' /[directory name here]
 
+For validating the bag using APTrust scripts
+
+    Visit https://sites.google.com/a/aptrust.org/member-wiki/partner-tools for the needed scripts.
+
 ##Ingest
 
 Full documentation on ingest can be found at: https://sites.google.com/a/aptrust.org/member-wiki/basic-operations/ingest. 
