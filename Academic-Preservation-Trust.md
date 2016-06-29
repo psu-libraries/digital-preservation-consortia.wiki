@@ -25,7 +25,7 @@ For invoking the BagIt python script (bagit.py) to create a valid APTrust bag, t
 
 For validating the bag using APTrust scripts
 
-    Visit https://sites.google.com/a/aptrust.org/member-wiki/partner-tools for the needed scripts.
+Visit https://sites.google.com/a/aptrust.org/member-wiki/partner-tools for the needed scripts.
 
 ##Ingest
 
